@@ -1,0 +1,115 @@
+PUA code,Latin key (type this),Sound (Latin Kinyarwanda),Kind,Glyph name
+U+F100,A,A,vowel,quotedbl
+U+F101,E,E,vowel,bar
+U+F102,I,I,vowel,braceright
+U+F103,O,O,vowel,braceleft
+U+F104,U,U,vowel,colon
+U+F105,B,B,sign,B
+U+F106,C,C,sign,C
+U+F107,D,D,sign,D
+U+F108,F,F,sign,F
+U+F109,G,G,sign,G
+U+F10A,H,H,sign,H
+U+F10B,J,J,sign,J
+U+F10C,K,K,sign,K
+U+F10D,M,M,sign,M
+U+F10E,N,N,sign,N
+U+F10F,P,P,sign,P
+U+F110,R,R/L,sign,R
+U+F111,S,S,sign,S
+U+F112,T,T,sign,T
+U+F113,V,V,sign,V
+U+F114,W,W,sign,W
+U+F115,Y,Y,sign,Y
+U+F116,Z,Z,sign,Z
+U+F117,"""",A,sign,A
+U+F118,|,E,sign,E
+U+F119,},I,sign,I
+U+F11A,{,O,sign,O
+U+F11B,:,U,sign,U
+U+F11C,L,JY,sign,L
+U+F11D,Q,SHY,sign,Q
+U+F11E,X,TS,sign,X
+U+F11F,ND,ND,cluster,N_D
+U+F120,NG,NG,cluster,N_G
+U+F121,CKW,CW,cluster,C_K_W
+U+F122,NZ,NZ,cluster,N_Z
+U+F123,QQ,NSHY,cluster,Q_Q
+U+F124,TT,(to confirm),cluster,T_T
+U+F125,YY,NY,cluster,Y_Y
+U+F126,PP,(to confirm),cluster,P_P
+U+F127,SS,NS,cluster,S_S
+U+F128,HH,SH,cluster,H_H
+U+F129,JJ,(to confirm),cluster,J_J
+U+F12A,KK,CY/KY,cluster,K_K
+U+F12B,LL,NJY,cluster,L_L
+U+F12C,ZZ,(to confirm),cluster,Z_Z
+U+F12D,CC,NC,cluster,C_C
+U+F12E,BB,(to confirm),cluster,B_B
+U+F12F,NN,NT,cluster,N_N
+U+F130,MM,MP,cluster,M_M
+U+F131,FF,MF,cluster,F_F
+U+F132,KKK,NCY/NKY,cluster,K_K_K
+U+F133,HHH,NSH,cluster,H_H_H
+U+F134,KW,KW,cluster,K_W
+U+F135,HHKW,SHW,cluster,H_H_K_W
+U+F136,QKW,(to confirm),cluster,Q_K_W
+U+F137,HHHKW,NSHW,cluster,H_H_H_K_W
+U+F138,QQKW,NSHYW,cluster,Q_Q_K_W
+U+F139,BBG,BW,cluster,B_B_G
+U+F13A,BBYGW,(to confirm),cluster,B_B_Y_G_W
+U+F13B,NYY,NNY/NYY,cluster,N_Y_Y
+U+F13C,NNYY,NTY,cluster,N_N_Y_Y
+U+F13D,TKW,TW,cluster,T_K_W
+U+F13E,TKK,TY,cluster,T_K_K
+U+F13F,FKK,FY,cluster,F_K_K
+U+F140,FK,FW,cluster,F_K
+U+F141,PKK,PY,cluster,P_K_K
+U+F142,RGW,RW,cluster,R_G_W
+U+F144,NGW,NGW,cluster,N_G_W
+U+F145,ZGW,ZGW/ZW,cluster,Z_G_W
+U+F146,GW,GW,cluster,G_W
+U+F147,NZGW,NZW,cluster,N_Z_G_W
+U+F148,SKW,SW,cluster,S_K_W
+U+F149,SKK,SY,cluster,S_K_K
+U+F14A,MYY,MY,cluster,M_Y_Y
+U+F14B,DGW,DW,cluster,D_G_W
+U+F14C,NDGW,NDW,cluster,N_D_G_W
+U+F14D,DL,RY,cluster,D_L
+U+F14E,NDL,NDY,cluster,N_D_L
+U+F14F,JGW,JW,cluster,J_G_W
+U+F150,SSKW,NSW,cluster,S_S_K_W
+U+F151,SSKK,NSY,cluster,S_S_K_K
+U+F152,CCKW,NCW,cluster,C_C_K_W
+U+F153,BBL,BY,cluster,B_B_L
+U+F154,PPKK,MPY,cluster,P_P_K_K
+U+F155,PK,PW,cluster,P_K
+U+F156,PPK,(to confirm),cluster,P_P_K
+U+F157,FFK,MFW,cluster,F_F_K
+U+F158,FFKK,MFY,cluster,F_F_K_K
+U+F159,VG,VW,cluster,V_G
+U+F15A,VL,VY,cluster,V_L
+U+F15B,"""G",(to confirm),cluster,A_G
+U+F15C,"""GW",(to confirm),cluster,A_G_W
+U+F15D,"""L",(to confirm),cluster,A_L
+U+F15E,}K,(to confirm),cluster,I_K
+U+F15F,}KK,(to confirm),cluster,I_K_K
+U+F160,{G,(to confirm),cluster,O_G
+U+F161,{GW,(to confirm),cluster,O_G_W
+U+F162,{L,(to confirm),cluster,O_L
+U+F163,||,(to confirm),cluster,E_E
+U+F164,|W,(to confirm),cluster,E_W
+U+F165,||W,(to confirm),cluster,E_E_W
+U+F166,TT||W,(to confirm),cluster,T_T_E_E_W
+U+F167,NN|W,(to confirm),cluster,N_N_E_W
+U+F168,XKW,TSW,cluster,X_K_W
+U+F169,M|,(to confirm),cluster,M_E
+U+F16A,MYY|W,(to confirm),cluster,M_Y_Y_E_W
+U+F16B,YY|W,(to confirm),cluster,Y_Y_E_W
+U+F16C,:GW,(to confirm),cluster,U_G_W
+U+F16D,"""YGW",(to confirm),cluster,A_Y_G_W
+U+F16E,SW,(to confirm),cluster,S_W
+U+F16F,MW,(to confirm),cluster,M_W
+U+F170,TTKW,(to confirm),cluster,T_T_K_W
+U+F171,e,(to confirm),sign,e
+U+F172,N|W,NW,cluster,N_E_W

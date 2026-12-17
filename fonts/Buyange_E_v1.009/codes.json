@@ -1,0 +1,1340 @@
+{
+ "letters": [
+  {
+   "glyph": "quotedbl",
+   "key": "\"",
+   "sound": "A",
+   "kind": "vowel",
+   "pua": 61696
+  },
+  {
+   "glyph": "bar",
+   "key": "|",
+   "sound": "E",
+   "kind": "vowel",
+   "pua": 61697
+  },
+  {
+   "glyph": "braceright",
+   "key": "}",
+   "sound": "I",
+   "kind": "vowel",
+   "pua": 61698
+  },
+  {
+   "glyph": "braceleft",
+   "key": "{",
+   "sound": "O",
+   "kind": "vowel",
+   "pua": 61699
+  },
+  {
+   "glyph": "colon",
+   "key": ":",
+   "sound": "U",
+   "kind": "vowel",
+   "pua": 61700
+  },
+  {
+   "glyph": "B",
+   "key": "B",
+   "sound": "B",
+   "kind": "sign",
+   "pua": 61701
+  },
+  {
+   "glyph": "C",
+   "key": "C",
+   "sound": "C",
+   "kind": "sign",
+   "pua": 61702
+  },
+  {
+   "glyph": "D",
+   "key": "D",
+   "sound": "D",
+   "kind": "sign",
+   "pua": 61703
+  },
+  {
+   "glyph": "F",
+   "key": "F",
+   "sound": "F",
+   "kind": "sign",
+   "pua": 61704
+  },
+  {
+   "glyph": "G",
+   "key": "G",
+   "sound": "G",
+   "kind": "sign",
+   "pua": 61705
+  },
+  {
+   "glyph": "H",
+   "key": "H",
+   "sound": "H",
+   "kind": "sign",
+   "pua": 61706
+  },
+  {
+   "glyph": "J",
+   "key": "J",
+   "sound": "J",
+   "kind": "sign",
+   "pua": 61707
+  },
+  {
+   "glyph": "K",
+   "key": "K",
+   "sound": "K",
+   "kind": "sign",
+   "pua": 61708
+  },
+  {
+   "glyph": "M",
+   "key": "M",
+   "sound": "M",
+   "kind": "sign",
+   "pua": 61709
+  },
+  {
+   "glyph": "N",
+   "key": "N",
+   "sound": "N",
+   "kind": "sign",
+   "pua": 61710
+  },
+  {
+   "glyph": "P",
+   "key": "P",
+   "sound": "P",
+   "kind": "sign",
+   "pua": 61711
+  },
+  {
+   "glyph": "R",
+   "key": "R",
+   "sound": "R/L",
+   "kind": "sign",
+   "pua": 61712
+  },
+  {
+   "glyph": "S",
+   "key": "S",
+   "sound": "S",
+   "kind": "sign",
+   "pua": 61713
+  },
+  {
+   "glyph": "T",
+   "key": "T",
+   "sound": "T",
+   "kind": "sign",
+   "pua": 61714
+  },
+  {
+   "glyph": "V",
+   "key": "V",
+   "sound": "V",
+   "kind": "sign",
+   "pua": 61715
+  },
+  {
+   "glyph": "W",
+   "key": "W",
+   "sound": "W",
+   "kind": "sign",
+   "pua": 61716
+  },
+  {
+   "glyph": "Y",
+   "key": "Y",
+   "sound": "Y",
+   "kind": "sign",
+   "pua": 61717
+  },
+  {
+   "glyph": "Z",
+   "key": "Z",
+   "sound": "Z",
+   "kind": "sign",
+   "pua": 61718
+  },
+  {
+   "glyph": "A",
+   "key": "A",
+   "sound": "A",
+   "kind": "sign",
+   "pua": 61719
+  },
+  {
+   "glyph": "E",
+   "key": "E",
+   "sound": "E",
+   "kind": "sign",
+   "pua": 61720
+  },
+  {
+   "glyph": "I",
+   "key": "I",
+   "sound": "I",
+   "kind": "sign",
+   "pua": 61721
+  },
+  {
+   "glyph": "O",
+   "key": "O",
+   "sound": "O",
+   "kind": "sign",
+   "pua": 61722
+  },
+  {
+   "glyph": "U",
+   "key": "U",
+   "sound": "U",
+   "kind": "sign",
+   "pua": 61723
+  },
+  {
+   "glyph": "L",
+   "key": "L",
+   "sound": "JY",
+   "kind": "sign",
+   "pua": 61724
+  },
+  {
+   "glyph": "Q",
+   "key": "Q",
+   "sound": "SHY",
+   "kind": "sign",
+   "pua": 61725
+  },
+  {
+   "glyph": "X",
+   "key": "X",
+   "sound": "TS",
+   "kind": "sign",
+   "pua": 61726
+  },
+  {
+   "glyph": "N_D",
+   "key": "ND",
+   "sound": "ND",
+   "kind": "cluster",
+   "pua": 61727
+  },
+  {
+   "glyph": "N_G",
+   "key": "NG",
+   "sound": "NG",
+   "kind": "cluster",
+   "pua": 61728
+  },
+  {
+   "glyph": "C_K_W",
+   "key": "CKW",
+   "sound": "CW",
+   "kind": "cluster",
+   "pua": 61729
+  },
+  {
+   "glyph": "N_Z",
+   "key": "NZ",
+   "sound": "NZ",
+   "kind": "cluster",
+   "pua": 61730
+  },
+  {
+   "glyph": "Q_Q",
+   "key": "QQ",
+   "sound": "NSHY",
+   "kind": "cluster",
+   "pua": 61731
+  },
+  {
+   "glyph": "T_T",
+   "key": "TT",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61732
+  },
+  {
+   "glyph": "Y_Y",
+   "key": "YY",
+   "sound": "NY",
+   "kind": "cluster",
+   "pua": 61733
+  },
+  {
+   "glyph": "P_P",
+   "key": "PP",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61734
+  },
+  {
+   "glyph": "S_S",
+   "key": "SS",
+   "sound": "NS",
+   "kind": "cluster",
+   "pua": 61735
+  },
+  {
+   "glyph": "H_H",
+   "key": "HH",
+   "sound": "SH",
+   "kind": "cluster",
+   "pua": 61736
+  },
+  {
+   "glyph": "J_J",
+   "key": "JJ",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61737
+  },
+  {
+   "glyph": "K_K",
+   "key": "KK",
+   "sound": "CY/KY",
+   "kind": "cluster",
+   "pua": 61738
+  },
+  {
+   "glyph": "L_L",
+   "key": "LL",
+   "sound": "NJY",
+   "kind": "cluster",
+   "pua": 61739
+  },
+  {
+   "glyph": "Z_Z",
+   "key": "ZZ",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61740
+  },
+  {
+   "glyph": "C_C",
+   "key": "CC",
+   "sound": "NC",
+   "kind": "cluster",
+   "pua": 61741
+  },
+  {
+   "glyph": "B_B",
+   "key": "BB",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61742
+  },
+  {
+   "glyph": "N_N",
+   "key": "NN",
+   "sound": "NT",
+   "kind": "cluster",
+   "pua": 61743
+  },
+  {
+   "glyph": "M_M",
+   "key": "MM",
+   "sound": "MP",
+   "kind": "cluster",
+   "pua": 61744
+  },
+  {
+   "glyph": "F_F",
+   "key": "FF",
+   "sound": "MF",
+   "kind": "cluster",
+   "pua": 61745
+  },
+  {
+   "glyph": "K_K_K",
+   "key": "KKK",
+   "sound": "NCY/NKY",
+   "kind": "cluster",
+   "pua": 61746
+  },
+  {
+   "glyph": "H_H_H",
+   "key": "HHH",
+   "sound": "NSH",
+   "kind": "cluster",
+   "pua": 61747
+  },
+  {
+   "glyph": "K_W",
+   "key": "KW",
+   "sound": "KW",
+   "kind": "cluster",
+   "pua": 61748
+  },
+  {
+   "glyph": "H_H_K_W",
+   "key": "HHKW",
+   "sound": "SHW",
+   "kind": "cluster",
+   "pua": 61749
+  },
+  {
+   "glyph": "Q_K_W",
+   "key": "QKW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61750
+  },
+  {
+   "glyph": "H_H_H_K_W",
+   "key": "HHHKW",
+   "sound": "NSHW",
+   "kind": "cluster",
+   "pua": 61751
+  },
+  {
+   "glyph": "Q_Q_K_W",
+   "key": "QQKW",
+   "sound": "NSHYW",
+   "kind": "cluster",
+   "pua": 61752
+  },
+  {
+   "glyph": "B_B_G",
+   "key": "BBG",
+   "sound": "BW",
+   "kind": "cluster",
+   "pua": 61753
+  },
+  {
+   "glyph": "B_B_Y_G_W",
+   "key": "BBYGW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61754
+  },
+  {
+   "glyph": "N_Y_Y",
+   "key": "NYY",
+   "sound": "NNY/NYY",
+   "kind": "cluster",
+   "pua": 61755
+  },
+  {
+   "glyph": "N_N_Y_Y",
+   "key": "NNYY",
+   "sound": "NTY",
+   "kind": "cluster",
+   "pua": 61756
+  },
+  {
+   "glyph": "T_K_W",
+   "key": "TKW",
+   "sound": "TW",
+   "kind": "cluster",
+   "pua": 61757
+  },
+  {
+   "glyph": "T_K_K",
+   "key": "TKK",
+   "sound": "TY",
+   "kind": "cluster",
+   "pua": 61758
+  },
+  {
+   "glyph": "F_K_K",
+   "key": "FKK",
+   "sound": "FY",
+   "kind": "cluster",
+   "pua": 61759
+  },
+  {
+   "glyph": "F_K",
+   "key": "FK",
+   "sound": "FW",
+   "kind": "cluster",
+   "pua": 61760
+  },
+  {
+   "glyph": "P_K_K",
+   "key": "PKK",
+   "sound": "PY",
+   "kind": "cluster",
+   "pua": 61761
+  },
+  {
+   "glyph": "R_G_W",
+   "key": "RGW",
+   "sound": "RW",
+   "kind": "cluster",
+   "pua": 61762
+  },
+  {
+   "glyph": "N_G_W",
+   "key": "NGW",
+   "sound": "NGW",
+   "kind": "cluster",
+   "pua": 61764
+  },
+  {
+   "glyph": "Z_G_W",
+   "key": "ZGW",
+   "sound": "ZGW/ZW",
+   "kind": "cluster",
+   "pua": 61765
+  },
+  {
+   "glyph": "G_W",
+   "key": "GW",
+   "sound": "GW",
+   "kind": "cluster",
+   "pua": 61766
+  },
+  {
+   "glyph": "N_Z_G_W",
+   "key": "NZGW",
+   "sound": "NZW",
+   "kind": "cluster",
+   "pua": 61767
+  },
+  {
+   "glyph": "S_K_W",
+   "key": "SKW",
+   "sound": "SW",
+   "kind": "cluster",
+   "pua": 61768
+  },
+  {
+   "glyph": "S_K_K",
+   "key": "SKK",
+   "sound": "SY",
+   "kind": "cluster",
+   "pua": 61769
+  },
+  {
+   "glyph": "M_Y_Y",
+   "key": "MYY",
+   "sound": "MY",
+   "kind": "cluster",
+   "pua": 61770
+  },
+  {
+   "glyph": "D_G_W",
+   "key": "DGW",
+   "sound": "DW",
+   "kind": "cluster",
+   "pua": 61771
+  },
+  {
+   "glyph": "N_D_G_W",
+   "key": "NDGW",
+   "sound": "NDW",
+   "kind": "cluster",
+   "pua": 61772
+  },
+  {
+   "glyph": "D_L",
+   "key": "DL",
+   "sound": "RY",
+   "kind": "cluster",
+   "pua": 61773
+  },
+  {
+   "glyph": "N_D_L",
+   "key": "NDL",
+   "sound": "NDY",
+   "kind": "cluster",
+   "pua": 61774
+  },
+  {
+   "glyph": "J_G_W",
+   "key": "JGW",
+   "sound": "JW",
+   "kind": "cluster",
+   "pua": 61775
+  },
+  {
+   "glyph": "S_S_K_W",
+   "key": "SSKW",
+   "sound": "NSW",
+   "kind": "cluster",
+   "pua": 61776
+  },
+  {
+   "glyph": "S_S_K_K",
+   "key": "SSKK",
+   "sound": "NSY",
+   "kind": "cluster",
+   "pua": 61777
+  },
+  {
+   "glyph": "C_C_K_W",
+   "key": "CCKW",
+   "sound": "NCW",
+   "kind": "cluster",
+   "pua": 61778
+  },
+  {
+   "glyph": "B_B_L",
+   "key": "BBL",
+   "sound": "BY",
+   "kind": "cluster",
+   "pua": 61779
+  },
+  {
+   "glyph": "P_P_K_K",
+   "key": "PPKK",
+   "sound": "MPY",
+   "kind": "cluster",
+   "pua": 61780
+  },
+  {
+   "glyph": "P_K",
+   "key": "PK",
+   "sound": "PW",
+   "kind": "cluster",
+   "pua": 61781
+  },
+  {
+   "glyph": "P_P_K",
+   "key": "PPK",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61782
+  },
+  {
+   "glyph": "F_F_K",
+   "key": "FFK",
+   "sound": "MFW",
+   "kind": "cluster",
+   "pua": 61783
+  },
+  {
+   "glyph": "F_F_K_K",
+   "key": "FFKK",
+   "sound": "MFY",
+   "kind": "cluster",
+   "pua": 61784
+  },
+  {
+   "glyph": "V_G",
+   "key": "VG",
+   "sound": "VW",
+   "kind": "cluster",
+   "pua": 61785
+  },
+  {
+   "glyph": "V_L",
+   "key": "VL",
+   "sound": "VY",
+   "kind": "cluster",
+   "pua": 61786
+  },
+  {
+   "glyph": "A_G",
+   "key": "AG",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61787
+  },
+  {
+   "glyph": "A_G_W",
+   "key": "AGW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61788
+  },
+  {
+   "glyph": "A_L",
+   "key": "AL",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61789
+  },
+  {
+   "glyph": "I_K",
+   "key": "IK",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61790
+  },
+  {
+   "glyph": "I_K_K",
+   "key": "IKK",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61791
+  },
+  {
+   "glyph": "O_G",
+   "key": "OG",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61792
+  },
+  {
+   "glyph": "O_G_W",
+   "key": "OGW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61793
+  },
+  {
+   "glyph": "O_L",
+   "key": "OL",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61794
+  },
+  {
+   "glyph": "E_E",
+   "key": "EE",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61795
+  },
+  {
+   "glyph": "E_W",
+   "key": "EW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61796
+  },
+  {
+   "glyph": "E_E_W",
+   "key": "EEW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61797
+  },
+  {
+   "glyph": "T_T_E_E_W",
+   "key": "TTEEW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61798
+  },
+  {
+   "glyph": "N_N_E_W",
+   "key": "NNEW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61799
+  },
+  {
+   "glyph": "X_K_W",
+   "key": "XKW",
+   "sound": "TSW",
+   "kind": "cluster",
+   "pua": 61800
+  },
+  {
+   "glyph": "M_E",
+   "key": "ME",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61801
+  },
+  {
+   "glyph": "M_Y_Y_E_W",
+   "key": "MYYEW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61802
+  },
+  {
+   "glyph": "Y_Y_E_W",
+   "key": "YYEW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61803
+  },
+  {
+   "glyph": "U_G_W",
+   "key": "UGW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61804
+  },
+  {
+   "glyph": "A_Y_G_W",
+   "key": "AYGW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61805
+  },
+  {
+   "glyph": "S_W",
+   "key": "SW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61806
+  },
+  {
+   "glyph": "M_W",
+   "key": "MW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61807
+  },
+  {
+   "glyph": "T_T_K_W",
+   "key": "TTKW",
+   "sound": "(to confirm)",
+   "kind": "cluster",
+   "pua": 61808
+  },
+  {
+   "glyph": "e",
+   "key": "e",
+   "sound": "(to confirm)",
+   "kind": "sign",
+   "pua": 61809
+  },
+  {
+   "glyph": "N_E_W",
+   "key": "NEW",
+   "sound": "NW",
+   "kind": "cluster",
+   "pua": 61810
+  }
+ ],
+ "numbers": [
+  {
+   "glyph": "Times10",
+   "pua": 62208
+  },
+  {
+   "glyph": "Times100",
+   "pua": 62209
+  },
+  {
+   "glyph": "times1000",
+   "pua": 62210
+  },
+  {
+   "glyph": "times10000",
+   "pua": 62211
+  },
+  {
+   "glyph": "X1000timesY100",
+   "pua": 62212
+  },
+  {
+   "glyph": "millions",
+   "pua": 62213
+  },
+  {
+   "glyph": "times10000000",
+   "pua": 62214
+  },
+  {
+   "glyph": "times100000000",
+   "pua": 62215
+  },
+  {
+   "glyph": "billions",
+   "pua": 62216
+  },
+  {
+   "glyph": "tenBillions",
+   "pua": 62217
+  },
+  {
+   "glyph": "hundredBillions",
+   "pua": 62464
+  },
+  {
+   "glyph": "trillions",
+   "pua": 62465
+  },
+  {
+   "glyph": "tenTrillions",
+   "pua": 62466
+  },
+  {
+   "glyph": "hundredTrillions",
+   "pua": 62467
+  },
+  {
+   "glyph": "quadrillions",
+   "pua": 62468
+  },
+  {
+   "glyph": "tenQuadrillions",
+   "pua": 62469
+  },
+  {
+   "glyph": "hundredQuadrillions",
+   "pua": 62470
+  },
+  {
+   "glyph": "quintillions",
+   "pua": 62471
+  },
+  {
+   "glyph": "tenQuintillions",
+   "pua": 62472
+  },
+  {
+   "glyph": "hundredQuintillions",
+   "pua": 62473
+  },
+  {
+   "glyph": "sextillions",
+   "pua": 62720
+  },
+  {
+   "glyph": "tenSextillions",
+   "pua": 62721
+  },
+  {
+   "glyph": "hundredSextillions",
+   "pua": 62722
+  },
+  {
+   "glyph": "septillions",
+   "pua": 62723
+  },
+  {
+   "glyph": "tenSeptillions",
+   "pua": 62724
+  },
+  {
+   "glyph": "times100septillion",
+   "pua": 62725
+  },
+  {
+   "glyph": "timesOctillion",
+   "pua": 62726
+  },
+  {
+   "glyph": "times10Octillion",
+   "pua": 62727
+  },
+  {
+   "glyph": "times100Octillion",
+   "pua": 62728
+  },
+  {
+   "glyph": "timesNonillions",
+   "pua": 62729
+  },
+  {
+   "glyph": "times10nonillion",
+   "pua": 62976
+  },
+  {
+   "glyph": "times100nonillion",
+   "pua": 62977
+  },
+  {
+   "glyph": "timesDecillion",
+   "pua": 62978
+  },
+  {
+   "glyph": "times10Decillion",
+   "pua": 62979
+  },
+  {
+   "glyph": "times100Decillion",
+   "pua": 62980
+  },
+  {
+   "glyph": "twenty",
+   "pua": 62982
+  },
+  {
+   "glyph": "thirty",
+   "pua": 62983
+  },
+  {
+   "glyph": "forty",
+   "pua": 62984
+  },
+  {
+   "glyph": "fifty",
+   "pua": 62985
+  },
+  {
+   "glyph": "sixty",
+   "pua": 63232
+  },
+  {
+   "glyph": "seventy",
+   "pua": 63233
+  },
+  {
+   "glyph": "eighty",
+   "pua": 63234
+  },
+  {
+   "glyph": "ninety",
+   "pua": 63235
+  },
+  {
+   "glyph": "hundred2",
+   "pua": 63236
+  },
+  {
+   "glyph": "hundred3",
+   "pua": 63237
+  },
+  {
+   "glyph": "hundred4",
+   "pua": 63238
+  },
+  {
+   "glyph": "hundred5",
+   "pua": 63239
+  },
+  {
+   "glyph": "hundred6",
+   "pua": 63240
+  },
+  {
+   "glyph": "hundred7",
+   "pua": 63241
+  },
+  {
+   "glyph": "hundred8",
+   "pua": 63248
+  },
+  {
+   "glyph": "hundred9",
+   "pua": 63249
+  },
+  {
+   "glyph": "thousand1",
+   "pua": 63250
+  },
+  {
+   "glyph": "thousand2",
+   "pua": 63251
+  },
+  {
+   "glyph": "thousand3",
+   "pua": 63252
+  },
+  {
+   "glyph": "thousand4",
+   "pua": 63253
+  },
+  {
+   "glyph": "thousand5",
+   "pua": 63254
+  },
+  {
+   "glyph": "thousand6",
+   "pua": 63255
+  },
+  {
+   "glyph": "thousand7",
+   "pua": 63256
+  },
+  {
+   "glyph": "thousand8",
+   "pua": 63257
+  },
+  {
+   "glyph": "thousand9",
+   "pua": 63264
+  },
+  {
+   "glyph": "tenThousand1",
+   "pua": 63265
+  },
+  {
+   "glyph": "tenThousand2",
+   "pua": 63266
+  },
+  {
+   "glyph": "tenThousand3",
+   "pua": 63267
+  },
+  {
+   "glyph": "tenThousand4",
+   "pua": 63268
+  },
+  {
+   "glyph": "tenThousand5",
+   "pua": 63269
+  },
+  {
+   "glyph": "tenThousand6",
+   "pua": 63270
+  },
+  {
+   "glyph": "tenThousand7",
+   "pua": 63271
+  },
+  {
+   "glyph": "tenThousand8",
+   "pua": 63272
+  },
+  {
+   "glyph": "tenThousand9",
+   "pua": 63273
+  },
+  {
+   "glyph": "hundredThousand1",
+   "pua": 63280
+  },
+  {
+   "glyph": "hundredThousand2",
+   "pua": 63281
+  },
+  {
+   "glyph": "hundredThousand3",
+   "pua": 63282
+  },
+  {
+   "glyph": "hundredThousand4",
+   "pua": 63283
+  },
+  {
+   "glyph": "hundredThousand5",
+   "pua": 63284
+  },
+  {
+   "glyph": "hundredThousand6",
+   "pua": 63285
+  },
+  {
+   "glyph": "hundredThousand7",
+   "pua": 63286
+  },
+  {
+   "glyph": "hundredThousand8",
+   "pua": 63287
+  },
+  {
+   "glyph": "hundredThousand9",
+   "pua": 63288
+  },
+  {
+   "glyph": "million1",
+   "pua": 63289
+  },
+  {
+   "glyph": "million2",
+   "pua": 63296
+  },
+  {
+   "glyph": "million3",
+   "pua": 63297
+  },
+  {
+   "glyph": "million4",
+   "pua": 63298
+  },
+  {
+   "glyph": "million5",
+   "pua": 63299
+  },
+  {
+   "glyph": "million6",
+   "pua": 63300
+  },
+  {
+   "glyph": "million7",
+   "pua": 63301
+  },
+  {
+   "glyph": "million8",
+   "pua": 63302
+  },
+  {
+   "glyph": "million9",
+   "pua": 63303
+  },
+  {
+   "glyph": "tenMillion1",
+   "pua": 63304
+  },
+  {
+   "glyph": "tenMillion2",
+   "pua": 63305
+  },
+  {
+   "glyph": "tenMillion3",
+   "pua": 63312
+  },
+  {
+   "glyph": "tenMillion4",
+   "pua": 63313
+  },
+  {
+   "glyph": "tenMillion5",
+   "pua": 63314
+  },
+  {
+   "glyph": "tenMillion6",
+   "pua": 63315
+  },
+  {
+   "glyph": "tenMillion7",
+   "pua": 63316
+  },
+  {
+   "glyph": "tenMillion8",
+   "pua": 63317
+  },
+  {
+   "glyph": "tenMillion9",
+   "pua": 63318
+  },
+  {
+   "glyph": "hundredMillion1",
+   "pua": 63319
+  },
+  {
+   "glyph": "hundredMillion2",
+   "pua": 63320
+  },
+  {
+   "glyph": "hundredMillion3",
+   "pua": 63321
+  },
+  {
+   "glyph": "hundredMillion4",
+   "pua": 63328
+  },
+  {
+   "glyph": "hundredMillion5",
+   "pua": 63329
+  },
+  {
+   "glyph": "hundredMillion6",
+   "pua": 63330
+  },
+  {
+   "glyph": "hundredMillion7",
+   "pua": 63331
+  },
+  {
+   "glyph": "hundredMillion8",
+   "pua": 63332
+  },
+  {
+   "glyph": "hundredMillion9",
+   "pua": 63333
+  },
+  {
+   "glyph": "billion1",
+   "pua": 63334
+  },
+  {
+   "glyph": "billion2",
+   "pua": 63335
+  },
+  {
+   "glyph": "billion3",
+   "pua": 63336
+  },
+  {
+   "glyph": "billion4",
+   "pua": 63337
+  },
+  {
+   "glyph": "billion5",
+   "pua": 63344
+  },
+  {
+   "glyph": "billion6",
+   "pua": 63345
+  },
+  {
+   "glyph": "billion7",
+   "pua": 63346
+  },
+  {
+   "glyph": "billion8",
+   "pua": 63347
+  },
+  {
+   "glyph": "billion9",
+   "pua": 63348
+  },
+  {
+   "glyph": "tenBillion1",
+   "pua": 63349
+  },
+  {
+   "glyph": "tenBillion2",
+   "pua": 63350
+  },
+  {
+   "glyph": "tenBillion3",
+   "pua": 63351
+  },
+  {
+   "glyph": "tenBillion4",
+   "pua": 63352
+  },
+  {
+   "glyph": "tenBillion5",
+   "pua": 63353
+  },
+  {
+   "glyph": "tenBillion6",
+   "pua": 63360
+  },
+  {
+   "glyph": "tenBillion7",
+   "pua": 63361
+  },
+  {
+   "glyph": "tenBillion8",
+   "pua": 63362
+  },
+  {
+   "glyph": "tenBillion9",
+   "pua": 63363
+  },
+  {
+   "glyph": "hundredBillion1",
+   "pua": 63364
+  },
+  {
+   "glyph": "hundredBillion2",
+   "pua": 63365
+  },
+  {
+   "glyph": "hundredBillion3",
+   "pua": 63366
+  },
+  {
+   "glyph": "hundredBillion4",
+   "pua": 63367
+  },
+  {
+   "glyph": "hundredBillion5",
+   "pua": 63368
+  },
+  {
+   "glyph": "hundredBillion6",
+   "pua": 63369
+  },
+  {
+   "glyph": "hundredBillion7",
+   "pua": 63376
+  },
+  {
+   "glyph": "hundredBillion8",
+   "pua": 63377
+  },
+  {
+   "glyph": "hundredBillion9",
+   "pua": 63378
+  },
+  {
+   "glyph": "trillions1",
+   "pua": 63379
+  },
+  {
+   "glyph": "trillion2",
+   "pua": 63380
+  }
+ ]
+}
