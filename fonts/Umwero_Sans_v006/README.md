@@ -43,6 +43,8 @@ Clusters (nshy, ndw, rgw …) join into one sign automatically, also in Word and
 - Space, apostrophe, optical kerning (about 8 000 pairs), TrueType hinting.
 
 ## Licence
-To be set with Osmond Tshuma. Not yet released for redistribution.
+Umwero Sans v006 is released under the **SIL Open Font License, Version 1.1 (OFL-1.1)**.
+
+See [OFL.txt](OFL.txt) for the complete licence text. The original creator and type designer credits above are retained.
 
 Umwero is listed in Unicode document L2/23-203 among scripts that have not yet submitted a proposal; it is not encoded in Unicode yet.
